@@ -182,8 +182,6 @@ overwrites the keys and returns the transport; `close()` overwrites the keys.
   exception of the parser.
 - Cryptography uses the Bouncy Castle lightweight API only; no JCA provider is registered.
 
-To report a vulnerability, see the [security policy](SECURITY.md).
-
 ## Building
 
 ```shell
